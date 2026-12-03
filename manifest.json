@@ -1,1 +1,10 @@
-{"name":"Korean Lyrics Lab","short_name":"Lyrics Lab","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#fdeef4","theme_color":"#fdeef4","lang":"ja"}
+{
+  "name": "Korean Lyrics Lab",
+  "short_name": "Lyrics Lab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdeef4",
+  "theme_color": "#fdeef4",
+  "lang": "ja"
+}
